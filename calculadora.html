@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang= "pt-br">
+<head>
+<meta charset = "UTF-8">
+<meta name ="viewpoint" content="width=device-width, initial-scale=1.0">
+<title> Calculadora </title>
+<style>
+    body {
+        background-color: lightcoral;
+        text-align: center;
+        padding-top: 50px;
+    }
+</style>
+</head>
+
+<body id="body">
+    <h1> Calculadora </h1>
+    <h2> Seja bem vindo </h2>
+  <hr>
+ <form>
+  <label for="numero">Digite os números a serem calculados: </label>
+  <input type="numberX" id="numeroX">
+  <input type="numberY" id="numeroY">
+    <h3>
+  <input type="button" onclick="VerificarAdicao();" value="Adição">
+  <input type="button" onclick="VerificarSubtracao();" value="Subtração">
+  <input type="button" onclick="VerificarMultiplicacao();" value="Multiplicação">
+  <input type="button" onclick="VerificarDivisao();" value="Divisão">
+    </h3>
+
+ </form>
+  <script src="script/calculadora.js"></script>
+</body>
+</html>
